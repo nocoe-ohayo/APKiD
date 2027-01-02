@@ -762,11 +762,10 @@ rule manxi_sec : packer
 
 rule promon_dex : packer
 {
-  // https://github.com/rednaga/APKiD/issues/504
   meta:
     description = "Promon Shield"
     url         = "https://promon.io/"
-    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236" // com.onespan.appshielding.sample.allinone
+    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236"
     author      = "nocoe-ohayo"
 
   strings:

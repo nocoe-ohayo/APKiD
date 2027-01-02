@@ -595,11 +595,10 @@ rule google_playintegrity_api : protector
 
 rule onespan_dex : protector
 {
-  // https://github.com/rednaga/APKiD/issues/504
   meta:
     description = "OneSpan App Shielding"
     url         = "https://www.onespan.com/"
-    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236" // com.onespan.appshielding.sample.allinone
+    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236"
     author      = "nocoe-ohayo"
 
   strings:
@@ -613,11 +612,10 @@ rule onespan_dex : protector
 
 rule threatfabric_dex : protector
 {
-  // https://github.com/rednaga/APKiD/issues/504
   meta:
     description = "ThreatFabric"
     url         = "https://www.threatfabric.com/"
-    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236" // com.onespan.appshielding.sample.allinone
+    sample      = "d0d49db7ddb055233457cafec4c15378565c153a71db415ebbf7870d5bff3236"
     author      = "nocoe-ohayo"
 
   strings:
